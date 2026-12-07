@@ -1,6 +1,6 @@
 {
   "_note": "Loads, reports, quotes and weather are EXAMPLE placeholders. Inbox and reminders are live counts only; private detail is behind the passphrase.",
-  "updated": "2026-12-04T07:00:00+02:00",
+  "updated": "2026-12-07T07:00:00+02:00",
   "weather": {
     "location": "Benoni",
     "temp_c": 24,
@@ -54,10 +54,10 @@
     }
   ],
   "inbox": {
-    "urgent": 10,
+    "urgent": 11,
     "needs_reply": 12,
     "source": "07:00 Outlook + Gmail",
-    "as_of": "4 Dec 07:00"
+    "as_of": "7 Dec 07:00"
   },
   "quotes": [
     {
