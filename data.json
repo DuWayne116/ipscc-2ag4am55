@@ -1,6 +1,6 @@
 {
   "_note": "Loads, reports, quotes and weather are EXAMPLE placeholders. Inbox and reminders are live counts only; private detail is behind the passphrase.",
-  "updated": "2026-12-11T07:00:00+02:00",
+  "updated": "2026-12-14T07:00:00+02:00",
   "weather": {
     "location": "Benoni",
     "temp_c": 24,
@@ -54,10 +54,10 @@
     }
   ],
   "inbox": {
-    "urgent": 11,
-    "needs_reply": 14,
+    "urgent": 10,
+    "needs_reply": 9,
     "source": "07:00 Outlook + Gmail",
-    "as_of": "11 Dec 07:00"
+    "as_of": "14 Dec 07:00"
   },
   "quotes": [
     {
@@ -102,7 +102,7 @@
   },
   "ticker": [
     "IPS PACKAGING // BENONI // EXPORT CRATING // CONTAINER PACKING & LASHING // LOAD SECURING // LOADMASTER SERVICES",
-    "INBOX 17 NOV 10:28 // 3 URGENT // 7 NEED REPLY // UNLOCK AND ASK JARVIS FOR DETAIL"
+    "INBOX 14 DEC 07:00 // 10 URGENT // 9 NEED REPLY // UNLOCK AND ASK JARVIS FOR DETAIL"
   ],
   "_example": [
     "loads",
